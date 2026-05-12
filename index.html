@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>
+    Media Downloader
+  </title>
+
+  <link
+    rel="stylesheet"
+    href="style.css"
+  >
+</head>
+<body>
+
+<div class="container">
+
+  <h1>
+    Media Downloader
+  </h1>
+
+  <div class="card">
+
+    <input
+      type="text"
+      id="urlInput"
+      placeholder="https://example.com"
+    >
+
+    <button onclick="scanSite()">
+      サイトを解析
+    </button>
+
+    <div
+      class="status"
+      id="status"
+    ></div>
+
+  </div>
+
+  <div class="card">
+
+    <h2>
+      検出結果
+    </h2>
+
+    <div class="actions">
+
+      <button onclick="selectAll()">
+        全選択
+      </button>
+
+      <button onclick="clearAll()">
+        全解除
+      </button>
+
+      <button onclick="downloadSelected()">
+        選択をDL
+      </button>
+
+    </div>
+
+    <div id="selectedCount">
+      0 件選択
+    </div>
+
+    <div
+      class="result"
+      id="result"
+    ></div>
+
+  </div>
+
+  <div class="card note">
+
+    Cloudflare Workerを利用して
+    CORS制限を回避しながら
+    メディア取得を行います。
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
